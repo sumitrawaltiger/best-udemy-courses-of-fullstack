@@ -65,32 +65,32 @@ const BTECH_ROADMAP = [
     ],
   },
   {
-    year: 'Skills 10–11',
-    theme: 'Databases → GraphQL',
+    year: 'Skill 10',
+    theme: 'Databases',
     icon: '🗄️',
     accent: 'y3',
-    topics: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'pgvector', 'GraphQL', 'Apollo Server', 'Apollo Client'],
-    blurb: 'Data layer first, then the API query language — 100 days of SQL & NoSQL (PostgreSQL, MySQL, MongoDB, Redis, pgvector), then 100 days of GraphQL (schema design, resolvers, Apollo, DataLoader, federation). Days 901–1100.',
+    topics: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'pgvector'],
+    blurb: 'SQL and NoSQL depth — 100 days of PostgreSQL, MySQL, MongoDB, Redis, and pgvector. Production data-layer knowledge that powers every ORM and cache layer in the skills that follow. Days 901–1000.',
     links: [
       { label: 'Java & Databases', to: '/java' },
     ],
   },
   {
-    year: 'Skills 12–16',
+    year: 'Skills 11–15',
     theme: 'J2SE → DSA → Spring Boot → Microservices → Quality Engineering',
     icon: '☕',
     accent: 'y3',
     topics: ['J2SE', 'DSA', 'Spring Boot', 'Kafka + Microservices', 'Quality Engineering'],
-    blurb: 'Java foundations then interview-ready DSA (Python + TypeScript + Java), then Spring Boot, Microservices (Kafka, CQRS, Saga, event sourcing, service mesh), then Quality Engineering (JUnit 5, Mockito, Testcontainers, Playwright, Vitest, Pact). Days 1101–1600.',
+    blurb: 'Java foundations then interview-ready DSA (Python + TypeScript + Java), then Spring Boot, Microservices (Kafka, CQRS, Saga, event sourcing, service mesh), then Quality Engineering (JUnit 5, Mockito, Testcontainers, Playwright, Vitest, Pact). Days 1001–1500.',
     links: [{ label: 'Java Stack', to: '/java' }],
   },
   {
-    year: 'Skills 17–21',
+    year: 'Skills 16–20',
     theme: 'AWS → DevOps → DevSecOps → SRE → System Design',
     icon: '☁️',
     accent: 'y5',
     topics: ['AWS SAA', 'RDS', 'IAM', 'Docker', 'Kubernetes', 'EKS', 'CI/CD', 'DevSecOps', 'SRE', 'System Design'],
-    blurb: 'Ship, scale, and operate — AWS (SAA + RDS + VPC + IAM + Lambda), DevOps (Docker, Kubernetes CKA, EKS, Helm, ArgoCD), DevSecOps (OWASP, OAuth2/OIDC, Vault, K8s RBAC), SRE (Prometheus, Grafana, SLOs), then System Design (HLD/LLD, CAP theorem, 50+ case studies). Days 1601–2100.',
+    blurb: 'Ship, scale, and operate — AWS (SAA + RDS + VPC + IAM + Lambda), DevOps (Docker, Kubernetes CKA, EKS, Helm, ArgoCD), DevSecOps (OWASP, OAuth2/OIDC, Vault, K8s RBAC), SRE (Prometheus, Grafana, SLOs), then System Design (HLD/LLD, CAP theorem, 50+ case studies). Days 1501–2000.',
     links: [
       { label: 'AWS Cloud', to: '/aws' },
       { label: 'DevOps', to: '/devops' },
@@ -128,16 +128,16 @@ export default function Home() {
               <span className="fle-hl">DevOps</span>
             </h1>
             <p className="fle-sub">
-              A structured <strong>2,100-day journey</strong> — <strong>21 skills × 100 days each</strong>:
+              A structured <strong>2,000-day journey</strong> — <strong>20 skills × 100 days each</strong>:
               Python · FastAPI · Agentic AI · JavaScript · TypeScript · React JS · Next JS · React Native ·
-              Express JS · Databases · GraphQL · J2SE · <strong>DSA</strong> · Spring Boot · Microservices ·
+              Express JS · Databases · J2SE · <strong>DSA</strong> · Spring Boot · Microservices ·
               Quality Engineering · AWS · DevOps · DevSecOps · SRE · and <strong>System Design</strong> to close.
-              NexusAI capstone built daily throughout all 2,100 days. One skill at a time, fully focused, front to back.
+              NexusAI capstone built daily throughout all 2,000 days. One skill at a time, fully focused, front to back.
             </p>
 
             <div className="fle-pills">
-              <span className="fle-pill"><span aria-hidden="true">⚡</span> 2,100 Days of Code</span>
-              <span className="fle-pill"><span aria-hidden="true">🧠</span> 21 Skills · 100 Days Each</span>
+              <span className="fle-pill"><span aria-hidden="true">⚡</span> 2,000 Days of Code</span>
+              <span className="fle-pill"><span aria-hidden="true">🧠</span> 20 Skills · 100 Days Each</span>
               <span className="fle-pill"><span aria-hidden="true">🚀</span> Python → FastAPI → Agentic AI → JS/TS → Java → DSA → Microservices → DevOps → System Design</span>
               <span className="fle-pill"><span aria-hidden="true">🏗️</span> Capstone Built Daily Throughout</span>
             </div>
@@ -214,11 +214,11 @@ export default function Home() {
       <section className="btech-roadmap" id="btech-roadmap">
         <div className="btech-inner">
           <span className="btech-badge">The Roadmap</span>
-          <h2 className="btech-title">The 2,100-Day Learning Path</h2>
+          <h2 className="btech-title">The 2,000-Day Learning Path</h2>
           <p className="btech-sub">
-            A structured path to a forward deployed engineer — <strong>21 skills × 100 days each</strong>:{' '}
-            <strong>Python → FastAPI → Agentic AI → JavaScript → TypeScript → React JS → Next JS → React Native → Express JS → Databases → GraphQL → J2SE → DSA → Spring Boot → Microservices → Quality Engineering → AWS → DevOps → DevSecOps → SRE → System Design</strong> — <strong>2,100 days</strong> total.
-            Each skill gets a dedicated 100-day block; NexusAI is built daily throughout all 2,100 days.
+            A structured path to a forward deployed engineer — <strong>20 skills × 100 days each</strong>:{' '}
+            <strong>Python → FastAPI → Agentic AI → JavaScript → TypeScript → React JS → Next JS → React Native → Express JS → Databases → J2SE → DSA → Spring Boot → Microservices → Quality Engineering → AWS → DevOps → DevSecOps → SRE → System Design</strong> — <strong>2,000 days</strong> total.
+            Each skill gets a dedicated 100-day block; NexusAI is built daily throughout all 2,000 days.
           </p>
           <div className="btech-grid">
             {BTECH_ROADMAP.map((yr) => (
@@ -889,19 +889,19 @@ export default function Home() {
       <section className="thunder-plus-section thunder-interview-section" id="thunder-interview-prep">
         <div className="thunder-plus-inner">
           <span className="thunder-plus-badge thunder-plus-badge-interview">
-            2,100 days · 21 skills
+            2,000 days · 20 skills
           </span>
           <h2>Thunder++ — The Full Journey</h2>
           <p className="section-desc">
-            <strong>21 skills × 100 days</strong> — starting with <strong>Python</strong>, <strong>FastAPI</strong> and <strong>Agentic AI</strong>,
+            <strong>20 skills × 100 days</strong> — starting with <strong>Python</strong>, <strong>FastAPI</strong> and <strong>Agentic AI</strong>,
             through the full <strong>JavaScript/TypeScript front-end stack</strong> (JS → TS → React → Next.js → React Native → Express),
             into the <strong>Java back-end stack</strong> (J2SE → DSA → Spring Boot → Microservices → Quality Engineering),
             and closing with <strong>cloud and operations</strong> (AWS → DevOps → DevSecOps → SRE → System Design) —
-            with <strong>NexusAI</strong> built daily throughout every one of the 2,100 days. That's <strong>2,100 days</strong> of focused study, front to back.
+            with <strong>NexusAI</strong> built daily throughout every one of the 2,000 days. That's <strong>2,000 days</strong> of focused study, front to back.
           </p>
           <div className="thunder-plus-highlights">
             <span>🐍 Python First</span>
-            <span>⌨️ 21 Skills · 100 Days Each</span>
+            <span>⌨️ 20 Skills · 100 Days Each</span>
             <span>☁️ JS → Java → DevOps → System Design</span>
             <span>📐 NexusAI Built Throughout</span>
           </div>

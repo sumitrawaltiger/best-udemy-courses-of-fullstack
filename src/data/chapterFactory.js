@@ -20,7 +20,7 @@ export function slugify(text) {
     .replace(/^-|-$/g, '');
 }
 
-const COURSE_START = new Date(2026, 11, 2); // 2 Dec 2026 — Day 1 (Fri) of the 2,100-day journey
+const COURSE_START = new Date(2026, 11, 2); // Lesson-date anchor (2 Dec 2026). The 20-skill roadmap starts Wed 30 Dec 2026.
 
 function formatDate(calendarDay) {
   const d = new Date(COURSE_START);
