@@ -61,7 +61,7 @@ function _calDate(dayN) {
 // Skill 19 · SRE                  Days 1801–1900 · 4 Dec 2031 – 12 Mar 2032
 // Skill 20 · System Design        Days 1901–2000 · 13 Mar 2032 – 20 Jun 2032
 // NexusAI capstone built daily throughout all 2,000 days — no separate Capstone block.
-// Calendar: setup = Sun 27 – Tue 29 Dec 2026, Day 1 = Wed 30 Dec 2026, Day 2,000 = Sun 20 Jun 2032.
+// Calendar: setup = Mon 28 – Tue 29 Dec 2026, Day 1 = Wed 30 Dec 2026, Day 2,000 = Sun 20 Jun 2032.
 
 const PHASE_DAYS = [
   [1, 100],
@@ -318,10 +318,10 @@ export default function RoadmapHome() {
   return (
     <div className="roadmap-page">
       <section className="roadmap-hero">
-        <span className="roadmap-hero-badge">📍 Setup Sun 27 – Tue 29 Dec 2026 · Day 1 = Wed 30 Dec 2026 · 20 skills · 2,000 days · ~66 months</span>
+        <span className="roadmap-hero-badge">📍 Setup Mon 28 – Tue 29 Dec 2026 · Day 1 = Wed 30 Dec 2026 · 20 skills · 2,000 days · ~66 months</span>
         <h1 className="roadmap-hero-title">20 Skills, 2,000 Days</h1>
         <p className="roadmap-hero-sub">
-          Starts with <strong>three setup days (Sun 27 – Tue 29 Dec)</strong>, then <strong>20 skills · 100 days each</strong>{' '}
+          Starts with <strong>two setup days (Mon 28 – Tue 29 Dec)</strong>, then <strong>20 skills · 100 days each</strong>{' '}
           mastered end to end —{' '}
           <strong>Python</strong> {'→'} <strong>FastAPI</strong> {'→'} <strong>Agentic AI</strong> {'→'} <strong>JavaScript</strong> {'→'} <strong>TypeScript</strong> {'→'}{' '}
           <strong>React JS</strong> {'→'} <strong>Next JS</strong> {'→'} <strong>React Native</strong> {'→'} <strong>Express JS</strong> {'→'}{' '}
@@ -401,7 +401,7 @@ export default function RoadmapHome() {
           </table>
         </div>
         <p style={{ textAlign: 'center', color: '#6b7b8e', fontSize: '0.75rem', marginTop: '10px' }}>
-          Setup = Sun 27 – Tue 29 Dec 2026 · Day 1 = Wed 30 Dec 2026 · 20 skills · 2,000 days · journey ends Sun 20 Jun 2032
+          Setup = Mon 28 – Tue 29 Dec 2026 · Day 1 = Wed 30 Dec 2026 · 20 skills · 2,000 days · journey ends Sun 20 Jun 2032
         </p>
       </section>
 
@@ -410,22 +410,17 @@ export default function RoadmapHome() {
         style={{ maxWidth: '780px', margin: '4px auto 8px' }}
       >
         <h2 style={{ fontSize: '1.05rem', fontWeight: 800, margin: '0 0 4px', textAlign: 'center' }}>
-          🛠️ Three setup days — before everything else
+          🛠️ Two setup days — before everything else
         </h2>
         <p style={{ textAlign: 'center', opacity: 0.7, fontSize: '0.9rem', margin: '0 0 14px' }}>
-          Environment and prerequisites across Sunday, Monday, and Tuesday. Day 1 starts Wednesday 30 Dec.
+          Accounts and prerequisites across Monday and Tuesday. Day 1 starts Wednesday 30 Dec.
         </p>
         {[
-          {
-            to: '/day-000',
-            title: 'Sun 27 Dec · Machine & tools',
-            detail: 'Node.js · Git · VS Code · Chrome DevTools · project folder',
-            hint: ' · start here',
-          },
           {
             to: '/day-000-mon',
             title: 'Mon 28 Dec · Accounts & routine',
             detail: 'GitHub · Netlify · course platforms · 4:00 AM study block · roadmap',
+            hint: ' · start here',
           },
           {
             to: '/day-000-tue',
@@ -552,7 +547,7 @@ export default function RoadmapHome() {
       <section className="roadmap-flow">
         <h2 className="roadmap-flow-title">The flow, end to end</h2>
         <p className="roadmap-flow-text">
-          Three setup days (27–29 Dec), then 20 skills at 100 days each:{' '}
+          Two setup days (28–29 Dec), then 20 skills at 100 days each:{' '}
           <strong>Python</strong> {'→'} <strong>FastAPI</strong> {'→'} <strong>Agentic AI</strong> {'→'} <strong>JavaScript</strong> {'→'} <strong>TypeScript</strong> {'→'}{' '}
           <strong>React JS</strong> {'→'} <strong>Next JS</strong> {'→'} <strong>React Native</strong> {'→'} <strong>Express JS</strong> {'→'}{' '}
           <strong>Databases</strong> {'→'} <strong>J2SE</strong> {'→'} <strong>DSA</strong> {'→'}{' '}

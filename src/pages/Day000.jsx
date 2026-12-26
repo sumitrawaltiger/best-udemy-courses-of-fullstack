@@ -1,112 +1,20 @@
 import { useEffect, useRef } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, Navigate } from 'react-router-dom';
 import './Day001.css';
-
-const SUN = {
-  id: 'sun',
-  datetime: 'Setup 1 of 3 · Sun 27 Dec 2026',
-  tags: ['~66 Months', '2000 Days', 'Setup 1 of 3', 'Sun 27 Dec 2026'],
-  theme: 'ENVIRONMENT · MACHINE & TOOLS · SUNDAY',
-  profileRole: '2000 DAYS · SETUP 1 OF 3',
-  progressWidth: '0.02%',
-  prev: { href: '/', label: 'Home' },
-  next: { href: '/day-000-mon', label: 'Mon 28 Dec →' },
-  hashtags: ['#Day0', '#Setup', '#Sunday', '#2000Days'],
-  summary: (
-    <>
-      <strong>Sunday 27 Dec 2026 — day 1 of 3 for environment setup.</strong>{' '}
-      Install <code>Node.js</code>, <code>Git</code>, and <code>VS Code</code>, open Chrome DevTools,
-      and make a clean project folder. No lectures today — get the machine ready so Monday can
-      cover accounts and the study system.
-    </>
-  ),
-  checklistTitle: 'SETUP CHECKLIST — MACHINE',
-  checklist: [
-    {
-      title: 'Node.js & npm',
-      text: 'installed the Node.js LTS runtime and npm package manager — the base for every JS/TS project on the roadmap',
-    },
-    {
-      title: 'Git',
-      text: 'installed Git and set my name and email so every commit across 2,000 days is signed to me',
-    },
-    {
-      title: 'VS Code',
-      text: 'installed VS Code with Prettier, ESLint, and GitLens — the editor for the whole journey',
-    },
-    {
-      title: 'Chrome + DevTools',
-      text: 'set Chrome as the dev browser and opened DevTools (F12) — Console, Elements, Network, and the debugger',
-    },
-    {
-      title: 'Terminal',
-      text: 'configured the terminal so node, npm, and git run comfortably from day one',
-    },
-    {
-      title: 'Project folder',
-      text: 'created a clean ~/dev workspace with one folder per skill — a home for every project',
-    },
-  ],
-  sections: [
-    {
-      icon: '🧰',
-      title: 'CORE TOOLS',
-      columns: 4,
-      cards: [
-        {
-          icon: '🟢',
-          title: 'Node.js & npm',
-          titleClass: 'card-title-green',
-          subtitle: 'JavaScript Runtime',
-          description:
-            'Node.js runs JavaScript outside the browser and ships with npm. Install the LTS version, then verify both are on your PATH.',
-          code: 'node -v   # v22.x (LTS)\nnpm -v    # 10.x',
-        },
-        {
-          icon: '🔧',
-          title: 'Git',
-          titleClass: 'card-title-amber',
-          subtitle: 'Version Control',
-          description:
-            'Git tracks every change. Set your identity once so every commit across 2,000 days is signed to you. The GitHub account itself is Monday.',
-          code: 'git --version\ngit config --global user.name "Sumit Rawal"\ngit config --global user.email "you@email.com"',
-        },
-        {
-          icon: '🧩',
-          title: 'VS Code',
-          titleClass: 'card-title-blue',
-          subtitle: 'Editor + Extensions',
-          description:
-            'Install VS Code and add Prettier (format on save), ESLint, and GitLens. These three make clean code the default.',
-          code: '// Recommended extensions\nesbenp.prettier-vscode\ndbaeumer.vscode-eslint\neamodio.gitlens',
-        },
-        {
-          icon: '🌐',
-          title: 'Chrome + DevTools',
-          titleClass: 'card-title-cyan',
-          subtitle: 'Browser & Debugging',
-          description:
-            'Chrome’s DevTools (F12) is where you inspect the DOM, watch network calls, and debug. You will live in the Console tab.',
-          code: '// Open the Console (F12) and try:\nconsole.log("Setup day 1 — tools ready");',
-        },
-      ],
-    },
-  ],
-};
 
 const MON = {
   id: 'mon',
-  datetime: 'Setup 2 of 3 · Mon 28 Dec 2026',
-  tags: ['~66 Months', '2000 Days', 'Setup 2 of 3', 'Mon 28 Dec 2026'],
+  datetime: 'Setup 1 of 2 · Mon 28 Dec 2026',
+  tags: ['~66 Months', '2000 Days', 'Setup 1 of 2', 'Mon 28 Dec 2026'],
   theme: 'ACCOUNTS · ROUTINE · ROADMAP · MONDAY',
-  profileRole: '2000 DAYS · SETUP 2 OF 3',
+  profileRole: '2000 DAYS · SETUP 1 OF 2',
   progressWidth: '0.03%',
-  prev: { href: '/day-000', label: '← Sun 27 Dec' },
+  prev: { href: '/', label: 'Home' },
   next: { href: '/day-000-tue', label: 'Tue 29 Dec →' },
   hashtags: ['#Day0', '#Setup', '#Monday', '#2000Days'],
   summary: (
     <>
-      <strong>Monday 28 Dec 2026 — day 2 of 3 for accounts and the study system.</strong>{' '}
+      <strong>Monday 28 Dec 2026 — day 1 of 2 for accounts and the study system.</strong>{' '}
       Create{' '}
       <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="day001-inline-link">
         GitHub
@@ -203,10 +111,10 @@ const MON = {
 
 const TUE = {
   id: 'tue',
-  datetime: 'Setup 3 of 3 · Tue 29 Dec 2026',
-  tags: ['~66 Months', '2000 Days', 'Setup 3 of 3', 'Tue 29 Dec 2026'],
+  datetime: 'Setup 2 of 2 · Tue 29 Dec 2026',
+  tags: ['~66 Months', '2000 Days', 'Setup 2 of 2', 'Tue 29 Dec 2026'],
   theme: 'PREREQUISITES · PYTHON · NEXUSAI · TUESDAY',
-  profileRole: '2000 DAYS · SETUP 3 OF 3',
+  profileRole: '2000 DAYS · SETUP 2 OF 2',
   progressWidth: '0.05%',
   prev: { href: '/day-000-mon', label: '← Mon 28 Dec' },
   next: { href: '/agentic-day-1', label: 'Day 1 · Agentic AI →' },
@@ -214,8 +122,8 @@ const TUE = {
   hashtags: ['#Day0', '#Prerequisites', '#Tuesday', '#2000Days'],
   summary: (
     <>
-      <strong>Tuesday 29 Dec 2026 — day 3 of 3, prerequisites before the journey.</strong>{' '}
-      Install Python 3 and a virtual environment, confirm Sunday’s tools still work, create the{' '}
+      <strong>Tuesday 29 Dec 2026 — day 2 of 2, prerequisites before the journey.</strong>{' '}
+      Install Python 3 and a virtual environment, confirm the toolchain still works, create the{' '}
       <a href="https://github.com/sumitrawaltiger/nexusai" target="_blank" rel="noopener noreferrer" className="day001-inline-link">
         NexusAI
       </a>{' '}
@@ -237,8 +145,8 @@ const TUE = {
       text: 'added the VS Code Python extension and ran a one-line script from the terminal',
     },
     {
-      title: 'Sunday’s tools still work',
-      text: 're-checked node -v, npm -v, and git --version so nothing from Sunday drifted',
+      title: 'Toolchain still works',
+      text: 're-checked node -v, npm -v, and git --version so the toolchain is ready for Day 1',
     },
     {
       title: 'NexusAI repo',
@@ -250,7 +158,7 @@ const TUE = {
     },
     {
       title: 'Ready for Day 1',
-      text: 'Day 1 (30 Dec 2026) starts the 2,000-day plan. The three setup days — Sun 27, Mon 28, Tue 29 — are complete',
+      text: 'Day 1 (30 Dec 2026) starts the 2,000-day plan. The two setup days — Mon 28 and Tue 29 — are complete',
     },
   ],
   sections: [
@@ -540,7 +448,7 @@ function SetupDay({ day }) {
 }
 
 export default function Day000() {
-  return <SetupDay day={SUN} />;
+  return <Navigate to="/day-000-mon" replace />;
 }
 
 export function Day000Mon() {

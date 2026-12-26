@@ -94,7 +94,7 @@ export const JS_TWO_WEEK_WEEKS = 2;
 export const INTERVIEW_PREP_CALENDAR_DAYS = 0;
 export const INTERVIEW_PREP_WEEKS = 0;
 
-// Full journey: setup = Sun 27 – Tue 29 Dec 2026 (3 days), Day 1 = Wed 30 Dec 2026. 20 skills · 2,000 days · ~66 months · ends Sun 20 Jun 2032.
+// Full journey: setup = Mon 28 – Tue 29 Dec 2026 (2 days), Day 1 = Wed 30 Dec 2026. 20 skills · 2,000 days · ~66 months · ends Sun 20 Jun 2032.
 // Skill  1 · Python               Days    1–100  · 30 Dec 2026 – 8 Apr 2027
 // Skill  2 · FastAPI              Days  101–200  · 9 Apr 2027 – 17 Jul 2027
 // Skill  3 · Agentic AI           Days  201–300  · 18 Jul 2027 – 25 Oct 2027
