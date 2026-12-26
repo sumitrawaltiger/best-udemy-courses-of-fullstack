@@ -295,6 +295,10 @@ body:has(.day001-page) {
   gap: 8px;
 }
 
+.day001-card-row--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .day001-card-row--3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -442,6 +446,7 @@ body:has(.day001-page) {
     transform: none !important;
   }
 
+  .day001-card-row--2,
   .day001-card-row--3,
   .day001-card-row--4 {
     grid-template-columns: 1fr;

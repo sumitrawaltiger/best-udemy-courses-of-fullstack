@@ -146,7 +146,7 @@ export default function Home() {
 
             <div className="fle-cta-row">
               <Link to="/day-000" className="fle-btn-primary">
-                Start Day 0 →
+                Start setup · Sun 27 Dec →
               </Link>
               <Link to="/roadmap" className="fle-btn-ghost">
                 View the Roadmap
@@ -154,7 +154,7 @@ export default function Home() {
             </div>
 
             <div className="fle-quicklinks">
-              <Link to="/day-000" className="fle-chip">🛠️ Day 0 · Setup</Link>
+              <Link to="/day-000" className="fle-chip">🛠️ Setup · 27–29 Dec</Link>
               <Link to="/genai" className="fle-chip">🤖 Gen AI Track</Link>
               <a href={PAID_COURSE_URL} target="_blank" rel="noopener noreferrer" className="fle-chip">🎬 Full Lectures</a>
               <Link to="/interview-questions" className="fle-chip">💬 Interview Q&amp;A</Link>

@@ -13,7 +13,7 @@ import K8sHome from './pages/K8sHome';
 import InterviewHome from './pages/InterviewHome';
 import MobileHome from './pages/MobileHome';
 import Chapter from './pages/Chapter';
-import Day000 from './pages/Day000';
+import Day000, { Day000Mon, Day000Tue } from './pages/Day000';
 import Day001 from './pages/Day001';
 import Day002 from './pages/Day002';
 import Day003 from './pages/Day003';
@@ -545,6 +545,8 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/day-000" element={<Day000 />} />
+        <Route path="/day-000-mon" element={<Day000Mon />} />
+        <Route path="/day-000-tue" element={<Day000Tue />} />
         <Route path="/day-001" element={<Day001 />} />
         <Route path="/day-002" element={<Day002 />} />
         <Route path="/day-003" element={<Day003 />} />

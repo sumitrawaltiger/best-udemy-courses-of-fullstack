@@ -61,7 +61,7 @@ function _calDate(dayN) {
 // Skill 19 · SRE                  Days 1801–1900 · 4 Dec 2031 – 12 Mar 2032
 // Skill 20 · System Design        Days 1901–2000 · 13 Mar 2032 – 20 Jun 2032
 // NexusAI capstone built daily throughout all 2,000 days — no separate Capstone block.
-// Calendar: Day 0 = Tue 29 Dec 2026, Day 1 = Wed 30 Dec 2026, Day 2,000 = Sun 20 Jun 2032.
+// Calendar: setup = Sun 27 – Tue 29 Dec 2026, Day 1 = Wed 30 Dec 2026, Day 2,000 = Sun 20 Jun 2032.
 
 const PHASE_DAYS = [
   [1, 100],
@@ -318,10 +318,10 @@ export default function RoadmapHome() {
   return (
     <div className="roadmap-page">
       <section className="roadmap-hero">
-        <span className="roadmap-hero-badge">📍 Day 0 = Tue 29 Dec 2026 · Day 1 = Wed 30 Dec 2026 · 20 skills · 2,000 days · ~66 months</span>
+        <span className="roadmap-hero-badge">📍 Setup Sun 27 – Tue 29 Dec 2026 · Day 1 = Wed 30 Dec 2026 · 20 skills · 2,000 days · ~66 months</span>
         <h1 className="roadmap-hero-title">20 Skills, 2,000 Days</h1>
         <p className="roadmap-hero-sub">
-          Starts with <strong>Day 0 — environment setup</strong>, then <strong>20 skills · 100 days each</strong>{' '}
+          Starts with <strong>three setup days (Sun 27 – Tue 29 Dec)</strong>, then <strong>20 skills · 100 days each</strong>{' '}
           mastered end to end —{' '}
           <strong>Python</strong> {'→'} <strong>FastAPI</strong> {'→'} <strong>Agentic AI</strong> {'→'} <strong>JavaScript</strong> {'→'} <strong>TypeScript</strong> {'→'}{' '}
           <strong>React JS</strong> {'→'} <strong>Next JS</strong> {'→'} <strong>React Native</strong> {'→'} <strong>Express JS</strong> {'→'}{' '}
@@ -401,7 +401,7 @@ export default function RoadmapHome() {
           </table>
         </div>
         <p style={{ textAlign: 'center', color: '#6b7b8e', fontSize: '0.75rem', marginTop: '10px' }}>
-          Day 0 = Tue 29 Dec 2026 · Day 1 = Wed 30 Dec 2026 · 20 skills · 2,000 days · journey ends Sun 20 Jun 2032
+          Setup = Sun 27 – Tue 29 Dec 2026 · Day 1 = Wed 30 Dec 2026 · 20 skills · 2,000 days · journey ends Sun 20 Jun 2032
         </p>
       </section>
 
@@ -410,32 +410,54 @@ export default function RoadmapHome() {
         style={{ maxWidth: '780px', margin: '4px auto 8px' }}
       >
         <h2 style={{ fontSize: '1.05rem', fontWeight: 800, margin: '0 0 4px', textAlign: 'center' }}>
-          🛠️ Day 0 — before everything else
+          🛠️ Three setup days — before everything else
         </h2>
         <p style={{ textAlign: 'center', opacity: 0.7, fontSize: '0.9rem', margin: '0 0 14px' }}>
-          Environment setup first — Node, Git, VS Code, accounts, and the daily routine.
+          Environment and prerequisites across Sunday, Monday, and Tuesday. Day 1 starts Wednesday 30 Dec.
         </p>
-        <Link
-          to="/day-000"
-          style={{
-            display: 'block',
-            padding: '14px 16px',
-            borderRadius: '14px',
-            border: '1px solid rgba(0, 255, 136, 0.35)',
-            background: 'rgba(0, 255, 136, 0.06)',
-            textDecoration: 'none',
-            color: 'inherit',
-            marginBottom: '4px',
-          }}
-        >
-          <div style={{ fontWeight: 800, fontSize: '1rem' }}>
-            <span aria-hidden="true">🛠️</span> Day 0 · Environment Setup
-            <span style={{ opacity: 0.55, fontWeight: 600, fontSize: '0.75rem' }}> · start here</span>
-          </div>
-          <div style={{ opacity: 0.7, fontSize: '0.85rem', marginTop: '4px' }}>
-            Node.js · Git · VS Code · Chrome DevTools · GitHub · Netlify · study routine
-          </div>
-        </Link>
+        {[
+          {
+            to: '/day-000',
+            title: 'Sun 27 Dec · Machine & tools',
+            detail: 'Node.js · Git · VS Code · Chrome DevTools · project folder',
+            hint: ' · start here',
+          },
+          {
+            to: '/day-000-mon',
+            title: 'Mon 28 Dec · Accounts & routine',
+            detail: 'GitHub · Netlify · course platforms · 4:00 AM study block · roadmap',
+          },
+          {
+            to: '/day-000-tue',
+            title: 'Tue 29 Dec · Prerequisites',
+            detail: 'Python 3 · venv · NexusAI repo · LeetCode account',
+          },
+        ].map((day) => (
+          <Link
+            key={day.to}
+            to={day.to}
+            style={{
+              display: 'block',
+              padding: '14px 16px',
+              borderRadius: '14px',
+              border: '1px solid rgba(0, 255, 136, 0.35)',
+              background: 'rgba(0, 255, 136, 0.06)',
+              textDecoration: 'none',
+              color: 'inherit',
+              marginBottom: '8px',
+            }}
+          >
+            <div style={{ fontWeight: 800, fontSize: '1rem' }}>
+              <span aria-hidden="true">🛠️</span> {day.title}
+              {day.hint && (
+                <span style={{ opacity: 0.55, fontWeight: 600, fontSize: '0.75rem' }}>{day.hint}</span>
+              )}
+            </div>
+            <div style={{ opacity: 0.7, fontSize: '0.85rem', marginTop: '4px' }}>
+              {day.detail}
+            </div>
+          </Link>
+        ))}
       </section>
 
       <div className="roadmap-timeline">
@@ -530,7 +552,7 @@ export default function RoadmapHome() {
       <section className="roadmap-flow">
         <h2 className="roadmap-flow-title">The flow, end to end</h2>
         <p className="roadmap-flow-text">
-          Day 0 setup, then 20 skills at 100 days each:{' '}
+          Three setup days (27–29 Dec), then 20 skills at 100 days each:{' '}
           <strong>Python</strong> {'→'} <strong>FastAPI</strong> {'→'} <strong>Agentic AI</strong> {'→'} <strong>JavaScript</strong> {'→'} <strong>TypeScript</strong> {'→'}{' '}
           <strong>React JS</strong> {'→'} <strong>Next JS</strong> {'→'} <strong>React Native</strong> {'→'} <strong>Express JS</strong> {'→'}{' '}
           <strong>Databases</strong> {'→'} <strong>J2SE</strong> {'→'} <strong>DSA</strong> {'→'}{' '}
