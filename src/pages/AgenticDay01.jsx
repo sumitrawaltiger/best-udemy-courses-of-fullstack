@@ -132,7 +132,7 @@ export default function AgenticDay01() {
       <div className="day001-scale-wrap" ref={scaleRef}>
         <header className="day001-topbar">
           <Link to="/" className="day001-nav-btn day001-nav-home">Home</Link>
-          <Link to="/day-000-tue" className="day001-nav-btn day001-nav-prev">← Setup · Tue</Link>
+          <Link to="/day-000" className="day001-nav-btn day001-nav-prev">← Day 0 · Tue</Link>
           <p className="day001-datetime">Day 1 · 30 Dec 2026</p>
           <Link to="/agentic-day-2" className="day001-nav-btn day001-nav-next">Day 2 →</Link>
         </header>

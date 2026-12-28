@@ -145,8 +145,8 @@ export default function Home() {
             <JourneyCountdown variant="hero" />
 
             <div className="fle-cta-row">
-              <Link to="/day-000-mon" className="fle-btn-primary">
-                Start setup · Mon 28 Dec →
+              <Link to="/day-000" className="fle-btn-primary">
+                Start Day 0 · Tue 29 Dec →
               </Link>
               <Link to="/roadmap" className="fle-btn-ghost">
                 View the Roadmap
@@ -154,7 +154,7 @@ export default function Home() {
             </div>
 
             <div className="fle-quicklinks">
-              <Link to="/day-000-mon" className="fle-chip">🛠️ Setup · 28–29 Dec</Link>
+              <Link to="/day-000" className="fle-chip">🛠️ Day 0 · Tue 29 Dec</Link>
               <Link to="/genai" className="fle-chip">🤖 Gen AI Track</Link>
               <a href={PAID_COURSE_URL} target="_blank" rel="noopener noreferrer" className="fle-chip">🎬 Full Lectures</a>
               <Link to="/interview-questions" className="fle-chip">💬 Interview Q&amp;A</Link>
